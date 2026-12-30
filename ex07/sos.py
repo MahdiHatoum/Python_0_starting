@@ -6,6 +6,7 @@ def main():
     try:
         assert len(sys.argv) == 2, "the arguments are bad"
         assert sys.argv[1].replace(" ", "").isalnum(), "the arguments are bad"
+        assert sys.argv[1].replace(" ", "").isascii(), "the arguments are bad"
         inp = sys.argv[1].upper()
         MORSE_CODE_DICT = {
             'A': '.-', 'B': '-...', 'C': '-.-.', 'D': '-..', 'E': '.',
