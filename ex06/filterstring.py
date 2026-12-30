@@ -3,6 +3,7 @@ import sys
 
 
 def is_int(s):
+    """checks if s can be cast to int"""
     try:
         int(s)
         return True
@@ -11,6 +12,7 @@ def is_int(s):
 
 
 def main():
+    """prints a list of words with length more than the argument"""
     try:
         assert len(sys.argv) == 3, "the arguments are bad"
         assert is_int(sys.argv[2]), "the arguments are bad"

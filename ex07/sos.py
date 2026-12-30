@@ -22,7 +22,7 @@ def main():
         res_str = " ".join(res)
         print(res_str)
     except AssertionError as e:
-        print(f"Assertion Error: {e}")
+        print(f"AssertionError: {e}")
 
 
 if __name__ == "__main__":

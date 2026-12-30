@@ -2,6 +2,7 @@ import sys
 
 
 def char_counter(text: str) -> list[int]:
+    """counts each type of character in {text} and returns them as a list"""
     counts = [0, 0, 0, 0, 0]
     punctuation = "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
 
@@ -20,11 +21,13 @@ def char_counter(text: str) -> list[int]:
 
 
 def main():
+    """handles incorrect input, calls char_counter, and prints the output"""
     try:
         assert len(sys.argv) <= 2, "more than one argument is provided"
 
         if len(sys.argv) < 2:
-            text = input("What is the text to count?\n")
+            print("What is the text to count?\n", end="", flush=True)
+            text = sys.stdin.readline()
         else:
             text = sys.argv[1]
 
