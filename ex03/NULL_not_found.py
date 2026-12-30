@@ -10,6 +10,6 @@ def NULL_not_found(object: any) -> int:
     elif isinstance(object, str) and object == "":
         print(f"Empty: {object} {type(object)}")
     else:
-        print("Type not found")
+        print("Type not Found")
         return 1
     return 0

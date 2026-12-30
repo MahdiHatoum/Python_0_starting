@@ -28,6 +28,9 @@ def main():
         if len(sys.argv) < 2:
             print("What is the text to count?\n", end="", flush=True)
             text = sys.stdin.readline()
+        elif len(sys.argv[1]) == 0:
+            print("What is the text to count?\n", end="", flush=True)
+            text = sys.stdin.readline()
         else:
             text = sys.argv[1]
 
